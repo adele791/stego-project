@@ -208,6 +208,42 @@
             <div class="result-box" id="result-text">Текст появится здесь после обработки...</div>
         </div>
     </div>
+    <!-- Информационный блок для фокус-группы и жюри -->
+    <div class="card" style="margin-top: 24px;">
+        <h2>💡 Как работает метод LSB (Наименее значимого бита)?</h2>
+        <p style="color: var(--text-muted); margin-top: 0;">
+            В отличие от обычного шифрования, которое превращает текст в непонятный набор символов и сразу привлекает
+            внимание, <strong>стеганография</strong> прячет сам факт наличия секретного сообщения.
+        </p>
+        <div
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-top: 15px;">
+            <div style="background: #0f172a; padding: 15px; border-radius: 8px; border: 1px solid #334155;">
+                <strong style="color: var(--primary);">1. Пиксели и цвет</strong>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;">
+                    Любое фото состоит из пикселей. Цвет каждого пикселя кодируется тремя числами (Красный, Зелёный,
+                    Синий) от 0 до 255.
+                </p>
+            </div>
+            <div style="background: #0f172a; padding: 15px; border-radius: 8px; border: 1px solid #334155;">
+                <strong style="color: var(--primary);">2. Подмена битов</strong>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;">
+                    Ваш текст переводится в двоичный код (0 и 1) и записывается в самые последние (младшие) биты каждого
+                    цвета.
+                </p>
+            </div>
+            <div style="background: #0f172a; padding: 15px; border-radius: 8px; border: 1px solid #334155;">
+                <strong style="color: var(--accent);">3. Невидимый результат</strong>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0;">
+                    Оттенок цвета меняется всего на 1 единицу — человеческий глаз не способен заметить разницу, а
+                    программа легко считывает текст обратно.
+                </p>
+            </div>
+        </div>
+        <p style="font-size: 0.85rem; color: #f59e0b; margin-top: 15px; margin-bottom: 0;">
+            ⚠️ <strong>Важно:</strong> Используйте только формат <strong>PNG</strong>. Формат JPEG сжимает картинку и
+            уничтожает спрятанные биты.
+        </p>
+    </div>
 
     <footer>
         <p>© Школьный проект по кибербезопасности. 10 класс.</p>
